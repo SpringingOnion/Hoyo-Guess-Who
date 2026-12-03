@@ -2715,6 +2715,17 @@
    "img": "portraits/zzz/zzz-1391.webp"
   },
   {
+   "id": "zzz-1651",
+   "name": "Kafka",
+   "rarity": 5,
+   "attrs": {
+    "gender": "Female",
+    "element": "Electric",
+    "specialty": "Anomaly"
+   },
+   "img": "portraits/zzz/zzz-1651.webp"
+  },
+  {
    "id": "zzz-1101",
    "name": "Koleda",
    "rarity": 5,
@@ -2946,6 +2957,17 @@
    "img": "portraits/zzz/zzz-1211.webp"
   },
   {
+   "id": "zzz-1661",
+   "name": "Robin",
+   "rarity": 5,
+   "attrs": {
+    "gender": "Female",
+    "element": "Ether",
+    "specialty": "Defense"
+   },
+   "img": "portraits/zzz/zzz-1661.webp"
+  },
+  {
    "id": "zzz-1621",
    "name": "Roxy",
    "rarity": 5,
@@ -3043,6 +3065,17 @@
     "specialty": "Rupture"
    },
    "img": "portraits/zzz/zzz-1531.webp"
+  },
+  {
+   "id": "zzz-1601",
+   "name": "Sunbringer",
+   "rarity": 5,
+   "attrs": {
+    "gender": "Female",
+    "element": "Fire",
+    "specialty": "Armorer"
+   },
+   "img": "portraits/zzz/zzz-1601.webp"
   },
   {
    "id": "zzz-1491",
