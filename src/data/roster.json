@@ -84,6 +84,18 @@
    "img": "portraits/gi/gi-10000021.webp"
   },
   {
+   "id": "gi-10000149",
+   "name": "Anastasya",
+   "rarity": 5,
+   "attrs": {
+    "gender": "Female",
+    "element": "Cryo",
+    "weapon": "Bow",
+    "region": "Snezhnaya"
+   },
+   "img": "portraits/gi/gi-10000149.webp"
+  },
+  {
    "id": "gi-10000057",
    "name": "Arataki Itto",
    "rarity": 5,
@@ -298,6 +310,18 @@
     "region": "Mondstadt"
    },
    "img": "portraits/gi/gi-10000115.webp"
+  },
+  {
+   "id": "gi-10000147",
+   "name": "Danica",
+   "rarity": 5,
+   "attrs": {
+    "gender": "Female",
+    "element": "Electro",
+    "weapon": "Claymore",
+    "region": "Snezhnaya"
+   },
+   "img": "portraits/gi/gi-10000147.webp"
   },
   {
    "id": "gi-10000079",
@@ -1586,6 +1610,16 @@
    "img": "portraits/hsr/hsr-1009.webp"
   },
   {
+   "id": "hsr-1515",
+   "name": "Astra Yao",
+   "rarity": 5,
+   "attrs": {
+    "element": "Quantum",
+    "path": "Harmony"
+   },
+   "img": "portraits/hsr/hsr-1515.webp"
+  },
+  {
    "id": "hsr-1304",
    "name": "Aventurine",
    "rarity": 5,
@@ -1769,6 +1803,16 @@
     "path": "The Hunt"
    },
    "img": "portraits/hsr/hsr-1305.webp"
+  },
+  {
+   "id": "hsr-1514",
+   "name": "Ellen",
+   "rarity": 5,
+   "attrs": {
+    "element": "Ice",
+    "path": "Destruction"
+   },
+   "img": "portraits/hsr/hsr-1514.webp"
   },
   {
    "id": "hsr-1505",
