@@ -1610,6 +1610,16 @@
    "img": "portraits/hsr/hsr-1009.webp"
   },
   {
+   "id": "hsr-1515",
+   "name": "Astra Yao",
+   "rarity": 5,
+   "attrs": {
+    "element": "Quantum",
+    "path": "Harmony"
+   },
+   "img": "portraits/hsr/hsr-1515.webp"
+  },
+  {
    "id": "hsr-1304",
    "name": "Aventurine",
    "rarity": 5,
@@ -1793,6 +1803,16 @@
     "path": "The Hunt"
    },
    "img": "portraits/hsr/hsr-1305.webp"
+  },
+  {
+   "id": "hsr-1514",
+   "name": "Ellen",
+   "rarity": 5,
+   "attrs": {
+    "element": "Ice",
+    "path": "Destruction"
+   },
+   "img": "portraits/hsr/hsr-1514.webp"
   },
   {
    "id": "hsr-1505",
